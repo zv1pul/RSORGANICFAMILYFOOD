@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RS Organic Family Food | Indian Vegetarian Catering in NYC</title>
+    <meta
+      name="description"
+      content="RS Organic Family Food offers homemade Indian vegetarian meals, catering, and weekly meal plans across New York City, Queens, and Long Island."
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="RS Organic Family Food home">
+        <span class="brand-mark">RS</span>
+        <span>
+          <strong>RS Organic Family Food</strong>
+          <small>Handmade Indian Vegetarian Kitchen</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#order">Order</a>
+        <a href="#service">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#order">Request Order</a>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Fresh vegetarian catering across NYC</p>
+          <h1>Organic Indian meals with the warmth of a home kitchen.</h1>
+          <p>
+            RS Organic Family Food LLC prepares handmade vegetarian dishes,
+            weekly meals, and catering trays with fresh ingredients, traditional
+            recipes, and thoughtful customization for every family, office, and
+            event.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#order">Build a Quote</a>
+            <a class="button secondary" href="#menu">Browse Menu</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-band" aria-label="Service highlights">
+        <article>
+          <strong>NYC, Queens & Long Island</strong>
+          <span>Pickup and delivery coordination available.</span>
+        </article>
+        <article>
+          <strong>Vegetarian, Vegan & Jain</strong>
+          <span>No onion/no garlic options on request.</span>
+        </article>
+        <article>
+          <strong>Quote-Based Orders</strong>
+          <span>Send your request now, confirm details later.</span>
+        </article>
+      </section>
+
+      <section id="about" class="section about-grid">
+        <div>
+          <p class="eyebrow">About the company</p>
+          <h2>Small-batch Indian food for people who miss the handmade touch.</h2>
+          <p>
+            Based in New York City, RS Organic Family Food LLC serves a niche
+            community looking for Indian vegetarian food that feels fresh,
+            personal, and lovingly prepared. The kitchen focuses on organic
+            ingredients where possible, classic comfort dishes, flexible family
+            portions, and catering that still tastes like it came from a home.
+          </p>
+          <div class="mission-card">
+            <h3>Mission</h3>
+            <p>
+              To bring wholesome, handmade Indian vegetarian meals to busy
+              families, professionals, and gatherings while preserving the
+              care, freshness, and flavor of a family kitchen.
+            </p>
+          </div>
+        </div>
+        <aside class="ceo-card">
+          <div class="portrait-placeholder" aria-hidden="true"></div>
+          <p class="eyebrow">Founder & CEO</p>
+          <h3>Radha Rani Singh</h3>
+          <p>
+            Radha Rani Singh leads RS Organic Family Food with a commitment to
+            nourishing vegetarian cooking, thoughtful hospitality, and recipes
+            rooted in Indian home traditions. Her vision is to make fresh,
+            organic, handmade food easier to access for New York families and
+            community events.
+          </p>
+        </aside>
+      </section>
+
+      <section class="values-section">
+        <div class="section compact">
+          <p class="eyebrow">What guides the kitchen</p>
+          <h2>Fresh ingredients, flexible meals, careful preparation.</h2>
+          <div class="values-grid">
+            <article>
+              <span>01</span>
+              <h3>Handmade Fresh</h3>
+              <p>Meals are prepared in smaller batches so flavor, texture, and care stay at the center.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Family Friendly</h3>
+              <p>Portions can be tailored for single meals, households, weekly plans, or larger trays.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Custom Comfort</h3>
+              <p>Spice level, allergies, vegan needs, Jain preferences, and special notes are captured up front.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Popular vegetarian cuisine</p>
+            <h2>Choose classics, breads, sweets, and catering favorites.</h2>
+          </div>
+          <p>
+            Pricing is currently quote-based. Select your dishes and preferences,
+            then send the request for review and confirmation.
+          </p>
+        </div>
+        <div class="filter-row" role="group" aria-label="Menu category filters">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="curries">Curries</button>
+          <button class="filter-button" type="button" data-filter="rice">Rice</button>
+          <button class="filter-button" type="button" data-filter="breads">Roti & Naan</button>
+          <button class="filter-button" type="button" data-filter="snacks">Snacks</button>
+          <button class="filter-button" type="button" data-filter="sweets">Sweets</button>
+        </div>
+        <div class="menu-grid" id="menuGrid"></div>
+      </section>
+
+      <section id="order" class="order-section">
+        <div class="section order-layout">
+          <div class="order-panel">
+            <p class="eyebrow">Request an order</p>
+            <h2>Customize your selections and send a quote request.</h2>
+            <form id="orderForm" class="order-form">
+              <div class="form-grid">
+                <label>
+                  Customer name
+                  <input type="text" name="customerName" placeholder="Your full name" required />
+                </label>
+                <label>
+                  Phone
+                  <input type="tel" name="phone" placeholder="(000) 000-0000" required />
+                </label>
+                <label>
+                  Email
+                  <input type="email" name="email" placeholder="you@example.com" required />
+                </label>
+                <label>
+                  Event or meal date
+                  <input type="date" name="eventDate" required />
+                </label>
+                <label>
+                  Order type
+                  <select name="orderType">
+                    <option>Individual meal order</option>
+                    <option>Family meal order</option>
+                    <option>Weekly meal plan</option>
+                    <option>Catering tray order</option>
+                    <option>Event catering</option>
+                  </select>
+                </label>
+                <label>
+                  Service preference
+                  <select name="servicePreference">
+                    <option>Delivery</option>
+                    <option>Pickup</option>
+                    <option>Either pickup or delivery</option>
+                  </select>
+                </label>
+                <label class="wide">
+                  Delivery area or pickup note
+                  <input type="text" name="location" placeholder="Neighborhood, borough, or delivery address" />
+                </label>
+              </div>
+
+              <fieldset>
+                <legend>Default preferences</legend>
+                <div class="choice-grid">
+                  <label>
+                    Portion size
+                    <select name="portion">
+                      <option>Single meal</option>
+                      <option>Family tray</option>
+                      <option>Catering tray</option>
+                    </select>
+                  </label>
+                  <label>
+                    Spice level
+                    <select name="spice">
+                      <option>Mild</option>
+                      <option>Medium</option>
+                      <option>Spicy</option>
+                      <option>Extra spicy</option>
+                    </select>
+                  </label>
+                  <label>
+                    Quantity
+                    <input type="number" name="quantity" min="1" value="1" />
+                  </label>
+                </div>
+              </fieldset>
+
+              <fieldset>
+                <legend>Diet and allergy notes</legend>
+                <div class="checkbox-grid">
+                  <label><input type="checkbox" name="diet" value="Vegan" /> Vegan</label>
+                  <label><input type="checkbox" name="diet" value="Jain / no onion / no garlic" /> Jain / no onion / no garlic</label>
+                  <label><input type="checkbox" name="diet" value="No dairy" /> No dairy</label>
+                  <label><input type="checkbox" name="diet" value="Nut allergy" /> Nut allergy</label>
+                  <label><input type="checkbox" name="diet" value="Gluten allergy" /> Gluten allergy</label>
+                  <label><input type="checkbox" name="diet" value="Sesame allergy" /> Sesame allergy</label>
+                  <label><input type="checkbox" name="diet" value="Soy allergy" /> Soy allergy</label>
+                </div>
+                <textarea name="allergyNotes" placeholder="List any other allergies or dietary restrictions"></textarea>
+              </fieldset>
+
+              <label>
+                Special notes
+                <textarea name="specialNotes" placeholder="Tell us about guests, serving timing, packaging preferences, or any dish-specific requests"></textarea>
+              </label>
+
+              <button class="button primary full" type="submit">Finalize Request</button>
+            </form>
+          </div>
+
+          <aside class="cart-panel" aria-live="polite">
+            <div class="cart-heading">
+              <div>
+                <p class="eyebrow">Cart</p>
+                <h3>Your quote request</h3>
+              </div>
+              <button class="text-button" id="clearCart" type="button">Clear</button>
+            </div>
+            <div id="cartItems" class="cart-items">
+              <p class="empty-cart">Choose dishes from the menu to begin.</p>
+            </div>
+            <div class="cart-note">
+              <strong>No payment collected online.</strong>
+              <span>The final quote will be confirmed by RS Organic Family Food after reviewing your request.</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="service" class="section service-grid">
+        <div>
+          <p class="eyebrow">Customer service</p>
+          <h2>Questions, catering details, and order help.</h2>
+          <p>
+            Contact information is set up as placeholders for now and can be
+            replaced with the final phone, email, and social links when ready.
+          </p>
+        </div>
+        <div class="contact-card">
+          <h3>Contact</h3>
+          <p><strong>Email:</strong> orders@rsorganicfamilyfood.com</p>
+          <p><strong>Phone:</strong> (000) 000-0000</p>
+          <p><strong>Service area:</strong> New York City, with more service in Queens and Long Island</p>
+          <p><strong>Hours:</strong> Monday - Saturday, 5:00 AM - 9:00 PM</p>
+          <p><strong>Social:</strong> Instagram, Facebook, and WhatsApp links coming soon</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>RS Organic Family Food LLC</strong>
+        <span>Handmade Indian vegetarian meals, catering, and weekly plans.</span>
+      </div>
+      <a href="#home">Back to top</a>
+    </footer>
+
+    <dialog id="summaryDialog" class="summary-dialog">
+      <div class="dialog-header">
+        <h2>Order Request Summary</h2>
+        <button id="closeDialog" type="button" aria-label="Close summary">×</button>
+      </div>
+      <pre id="orderSummary"></pre>
+      <p>
+        This draft is ready to connect to an email destination when the final
+        business inbox is available.
+      </p>
+    </dialog>
+
+    <script src="./script.js?v=2"></script>
+  </body>
+</html>
